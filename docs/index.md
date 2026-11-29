@@ -2,17 +2,14 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (100)
+# Tournois de tennis à venir (97)
 
-_Dernière mise à jour : 2026-11-28T14:47:54+01:00_  
+_Dernière mise à jour : 2026-11-29T14:53:51+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th><th>Épreuves éligibles</th></tr></thead>
   <tbody>
-    <tr><td>2026-11-28 → 2026-12-31</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_213849" target="_blank" rel="noopener noreferrer">LES PETITS AS TC PLAISIR</a></td><td>T.C. PLAISIR</td><td>PLAISIR</td><td>19,1 km</td><td>13/14 ans NC→N1</td></tr>
-    <tr><td>2026-11-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220081" target="_blank" rel="noopener noreferrer">TMC MESSIEURS SAMEDI 28/11/26 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
-    <tr><td>2026-11-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_313831" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/3 à 30/1</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/3→30/1</td></tr>
     <tr><td>2026-11-29</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_322865" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 29/11/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2026-11-30 → 2026-12-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_312102" target="_blank" rel="noopener noreferrer">Dec1 : 23h en Sénior, à 7h en +40, journée +35</a></td><td>TENNIS CLUB PARISIEN DE JOINVILLE</td><td>PARIS 12</td><td>17,6 km</td><td>Senior NC→30/1</td></tr>
     <tr><td>2026-12-05</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220083" target="_blank" rel="noopener noreferrer">TMC MESSIEURS SAMEDI 05/12/26 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
@@ -22,7 +19,7 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2026-12-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220085" target="_blank" rel="noopener noreferrer">TMC MESSIEURS SAMEDI 12/12/26 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2026-12-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_313832" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/3 à 30</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/3→30</td></tr>
     <tr class="is-new"><td>2026-12-12 → 2026-12-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_337393" target="_blank" rel="noopener noreferrer">TMC Non classé à 30/1</a> <span class="new-badge">NEW</span></td><td>TENNISPORT</td><td>GIF SUR YVETTE</td><td>15,8 km</td><td>Senior NC→30/1</td></tr>
-    <tr class="is-new"><td>2026-12-12 → 2026-12-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_337466" target="_blank" rel="noopener noreferrer">tmc 11/18 ans balle dure à Gif/Yvette</a> <span class="new-badge">NEW</span></td><td>TENNISPORT</td><td>GIF SUR YVETTE</td><td>15,8 km</td><td>15/16 ans NC→N1 ; 13/14 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2026-12-12 → 2026-12-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_337466" target="_blank" rel="noopener noreferrer">tmc 11/18 ans balle dure à Gif/Yvette</a> <span class="new-badge">NEW</span></td><td>TENNISPORT</td><td>GIF SUR YVETTE</td><td>15,8 km</td><td>15/16 ans NC→30/1 ; 13/14 ans NC→30/1</td></tr>
     <tr><td>2026-12-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220086" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 13/12/26 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2026-12-13 → 2026-12-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_318605" target="_blank" rel="noopener noreferrer">TOURNOI DE NOEL DE CLICHY de NC à 15/5 Séniors dames et messieurs</a></td><td>CLICHY (CS)</td><td>CLICHY</td><td>9,8 km</td><td>Senior NC→15/5</td></tr>
     <tr><td>2026-12-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_320826" target="_blank" rel="noopener noreferrer">TMC 11/12 et 13/14 ans</a></td><td>LE PETIT SMASH</td><td>PUTEAUX</td><td>6,1 km</td><td>13/14 ans NC→N1</td></tr>
