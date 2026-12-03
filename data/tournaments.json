@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-02T00:19:42+01:00",
-    "tournament_count": 100,
+    "last_scrape": "2026-12-03T05:29:05+01:00",
+    "tournament_count": 102,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
       "distance_km": 20,
@@ -650,6 +650,19 @@
       "first_seen": "2026-12-02T00:19:42+01:00"
     },
     {
+      "id": "MOJA_344599",
+      "name": "TMC senior 30 15/3",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-23",
+      "location": {
+        "club": "MENIL (TC DU)",
+        "city": "ASNIERES SUR SEINE"
+      },
+      "distance": "9,6 km",
+      "epreuves": "Senior 30/1→15/3",
+      "first_seen": "2026-12-03T05:29:05+01:00"
+    },
+    {
       "id": "MOJA_317173",
       "name": "TMC Morangis JOURNEE Messieurs 30/3 à 30/1",
       "date_start": "2026-12-22",
@@ -945,7 +958,7 @@
         "city": "VILLIERS LE BACLE"
       },
       "distance": "15,1 km",
-      "epreuves": "Senior NC→30/1",
+      "epreuves": "Senior 40→30/1",
       "first_seen": "2026-11-27T15:31:18+01:00"
     },
     {
@@ -1311,6 +1324,19 @@
       "distance": "15,9 km",
       "epreuves": "Senior 30/3→0",
       "first_seen": "2026-12-02T00:19:42+01:00"
+    },
+    {
+      "id": "MOJA_322653",
+      "name": "Fev1 : 23h en Sénior, à 7h en +40, journée +35",
+      "date_start": "2027-02-01",
+      "date_end": "2027-02-07",
+      "location": {
+        "club": "TENNIS CLUB PARISIEN DE JOINVILLE",
+        "city": "PARIS 12"
+      },
+      "distance": "17,6 km",
+      "epreuves": "Senior NC→30/1",
+      "first_seen": "2026-12-03T05:29:05+01:00"
     }
   ]
 }
