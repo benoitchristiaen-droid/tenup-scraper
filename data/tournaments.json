@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-06T15:04:09+01:00",
-    "tournament_count": 104,
+    "last_scrape": "2026-12-07T17:31:22+01:00",
+    "tournament_count": 109,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
       "distance_km": 20,
@@ -12,32 +12,6 @@
     }
   },
   "tournaments": [
-    {
-      "id": "MOJA_220084",
-      "name": "TMC MESSIEURS DIMANCHE 06/12/26 - LASA SPORT 2027",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "location": {
-        "club": "LASA SPORT ORGANISATION",
-        "city": "MONTREUIL"
-      },
-      "distance": "18,6 km",
-      "epreuves": "Senior NC→15/1",
-      "first_seen": "2026-10-07T13:27:13+02:00"
-    },
-    {
-      "id": "MOJA_320825",
-      "name": "TMC 13/14 ans ",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "location": {
-        "club": "LE PETIT SMASH",
-        "city": "PUTEAUX"
-      },
-      "distance": "6,1 km",
-      "epreuves": "13/14 ans NC→N1",
-      "first_seen": "2026-10-31T11:41:52+01:00"
-    },
     {
       "id": "MOJA_220085",
       "name": "TMC MESSIEURS SAMEDI 12/12/26 - LASA SPORT 2027",
@@ -910,6 +884,19 @@
       "first_seen": "2026-11-24T16:25:58+01:00"
     },
     {
+      "id": "MOJA_346524",
+      "name": "TMC seniors Hommes ",
+      "date_start": "2026-12-28",
+      "date_end": "2026-12-30",
+      "location": {
+        "club": "TENNIS CLUB BERANGER",
+        "city": "CHATILLON"
+      },
+      "distance": "7,1 km",
+      "epreuves": "Senior 30/4→30",
+      "first_seen": "2026-12-07T17:31:22+01:00"
+    },
+    {
       "id": "MOJA_319859",
       "name": "TMC 13/16ANS CHAMBOURCY 30/2-30/1",
       "date_start": "2026-12-29",
@@ -1222,6 +1209,19 @@
       "first_seen": "2026-11-18T14:35:38+01:00"
     },
     {
+      "id": "MOJA_346542",
+      "name": "TMC 11/12 ET 13/14 ANS ",
+      "date_start": "2027-01-17",
+      "date_end": "2027-01-17",
+      "location": {
+        "club": "LE PETIT SMASH",
+        "city": "PUTEAUX"
+      },
+      "distance": "6,1 km",
+      "epreuves": "13/14 ans NC→N1",
+      "first_seen": "2026-12-07T17:31:22+01:00"
+    },
+    {
       "id": "MOJA_322650",
       "name": "Janv2 : 23h en Sénior, à 7h en +40, journée +35",
       "date_start": "2027-01-18",
@@ -1300,6 +1300,19 @@
       "first_seen": "2026-11-25T16:06:59+01:00"
     },
     {
+      "id": "MOJA_346544",
+      "name": "TMC 13/14 ANS",
+      "date_start": "2027-01-24",
+      "date_end": "2027-01-24",
+      "location": {
+        "club": "LE PETIT SMASH",
+        "city": "PUTEAUX"
+      },
+      "distance": "6,1 km",
+      "epreuves": "13/14 ans NC→N1",
+      "first_seen": "2026-12-07T17:31:22+01:00"
+    },
+    {
       "id": "MOJA_305916",
       "name": "17é Open Sarcelles H et F",
       "date_start": "2027-01-29",
@@ -1363,6 +1376,58 @@
       "distance": "17,6 km",
       "epreuves": "Senior NC→30/1",
       "first_seen": "2026-12-03T05:29:05+01:00"
+    },
+    {
+      "id": "MOJA_299747",
+      "name": "Tournoi Open d'Hiver",
+      "date_start": "2027-02-05",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "MARGENCY (TC)",
+        "city": "MARGENCY"
+      },
+      "distance": "17,6 km",
+      "epreuves": "Senior NC→30/1",
+      "first_seen": "2026-12-07T17:31:22+01:00"
+    },
+    {
+      "id": "MOJA_307640",
+      "name": "Tournoi Senior Dames Messieurs 30/2 à -4/6",
+      "date_start": "2027-02-05",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "AS Tennis de MONTREUIL",
+        "city": "MONTREUIL"
+      },
+      "distance": "18,6 km",
+      "epreuves": "Senior 30/2→-4/6",
+      "first_seen": "2026-12-07T17:31:22+01:00"
+    },
+    {
+      "id": "MOJA_316410",
+      "name": "TCM OPEN HIVER",
+      "date_start": "2027-02-05",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "MONTIGNY (TENNIS CLUB MUNICIPAL)",
+        "city": "MONTIGNY LES CORMEILLES"
+      },
+      "distance": "15,8 km",
+      "epreuves": "Senior NC→4/6",
+      "first_seen": "2026-12-07T17:31:22+01:00"
+    },
+    {
+      "id": "MOJA_317749",
+      "name": "AS Pyramides - Tournoi Open Jeunes",
+      "date_start": "2027-02-05",
+      "date_end": "2027-02-13",
+      "location": {
+        "club": "A.S. LES PYRAMIDES",
+        "city": "LE PORT MARLY"
+      },
+      "distance": "8,5 km",
+      "epreuves": "13/14 ans NC→N1 ; 15/16 ans NC→N1",
+      "first_seen": "2026-12-07T17:31:22+01:00"
     }
   ]
 }
