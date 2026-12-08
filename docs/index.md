@@ -2,9 +2,9 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (109)
+# Tournois de tennis à venir (118)
 
-_Dernière mise à jour : 2026-12-07T17:31:22+01:00_  
+_Dernière mise à jour : 2026-12-08T17:05:49+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
@@ -35,6 +35,7 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2026-12-19 → 2027-01-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_320063" target="_blank" rel="noopener noreferrer">COUPE CANET</a></td><td>TENNIS CLUB DE PARIS</td><td>PARIS 16</td><td>3,8 km</td><td>Senior NC→N1</td></tr>
     <tr><td>2026-12-19 → 2026-12-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_330131" target="_blank" rel="noopener noreferrer">UMT GARCHES TC TMC senior limité 30</a></td><td>GARCHES TENNIS CLUB</td><td>GARCHES</td><td>1,4 km</td><td>Senior 30/2→30</td></tr>
     <tr><td>2026-12-19 → 2026-12-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_337401" target="_blank" rel="noopener noreferrer">TMC Non classé à 30/1 à gif/Yvette</a></td><td>TENNISPORT</td><td>GIF SUR YVETTE</td><td>15,8 km</td><td>Senior NC→30/1</td></tr>
+    <tr class="is-new"><td>2026-12-19 → 2026-12-24</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_347171" target="_blank" rel="noopener noreferrer">TMC Interne 15/16 ans Clamart</a> <span class="new-badge">NEW</span></td><td>CLAMART (TC)</td><td>CLAMART</td><td>6,7 km</td><td>15/16 ans NC→0</td></tr>
     <tr><td>2026-12-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_219402" target="_blank" rel="noopener noreferrer">TMC 15/16 garçons 30/4-30/1</a></td><td>TC PANTIN</td><td>PANTIN</td><td>15,6 km</td><td>15/16 ans 30/4→30/1</td></tr>
     <tr><td>2026-12-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220088" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 20/12/26 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2026-12-20 → 2027-01-10</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_306520" target="_blank" rel="noopener noreferrer">Tournoi Orsay limité à 15/1</a></td><td>T.C. ORSAY</td><td>ORSAY</td><td>18,2 km</td><td>Senior NC→15/1</td></tr>
@@ -119,5 +120,13 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr class="is-new"><td>2027-02-05 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_307640" target="_blank" rel="noopener noreferrer">Tournoi Senior Dames Messieurs 30/2 à -4/6</a> <span class="new-badge">NEW</span></td><td>AS Tennis de MONTREUIL</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior 30/2→-4/6</td></tr>
     <tr class="is-new"><td>2027-02-05 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_316410" target="_blank" rel="noopener noreferrer">TCM OPEN HIVER</a> <span class="new-badge">NEW</span></td><td>MONTIGNY (TENNIS CLUB MUNICIPAL)</td><td>MONTIGNY LES CORMEILLES</td><td>15,8 km</td><td>Senior NC→4/6</td></tr>
     <tr class="is-new"><td>2027-02-05 → 2027-02-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_317749" target="_blank" rel="noopener noreferrer">AS Pyramides - Tournoi Open Jeunes</a> <span class="new-badge">NEW</span></td><td>A.S. LES PYRAMIDES</td><td>LE PORT MARLY</td><td>8,5 km</td><td>13/14 ans NC→N1 ; 15/16 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-02-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_308618" target="_blank" rel="noopener noreferrer">Grand Prix des jeunes l'Haÿ-les-Roses</a> <span class="new-badge">NEW</span></td><td>C.A.L. TC L'HAY LES ROSES</td><td>L HAY LES ROSES</td><td>12,4 km</td><td>13/14 ans NC→N1 ; 15/16 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-03-14</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_320544" target="_blank" rel="noopener noreferrer">grand tournoi d'hivers</a> <span class="new-badge">NEW</span></td><td>A.S. MINORANGE</td><td>GUYANCOURT</td><td>14,1 km</td><td>Senior NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-02-14</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_321663" target="_blank" rel="noopener noreferrer">Tournoi Jeune Hiver ASMinorange S1</a> <span class="new-badge">NEW</span></td><td>A.S. MINORANGE</td><td>GUYANCOURT</td><td>14,1 km</td><td>15/16 ans NC→N1 ; 13/14 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328164" target="_blank" rel="noopener noreferrer">Tournoi Open Seniors</a> <span class="new-badge">NEW</span></td><td>RACING CLUB DE FRANCE</td><td>PARIS 17</td><td>8,2 km</td><td>Senior NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_330528" target="_blank" rel="noopener noreferrer">Championnat Individuel 4ème série (décentralisé au TCBB)</a> <span class="new-badge">NEW</span></td><td>CD HAUTS DE SEINE</td><td>RUEIL MALMAISON</td><td>4,4 km</td><td>Senior NC→30/1</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_331149" target="_blank" rel="noopener noreferrer">TOURNOI JEUNES SMTC 13/14 ans et 17/18 ans - GPJ92</a> <span class="new-badge">NEW</span></td><td>MONTROUGE (SMTC)</td><td>MONTROUGE</td><td>8,3 km</td><td>13/14 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-02-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_336866" target="_blank" rel="noopener noreferrer">Tournoi Jeunes Meudon Hiver</a> <span class="new-badge">NEW</span></td><td>MEUDON TENNIS (AS)</td><td>MEUDON</td><td>5,4 km</td><td>13/14 ans NC→N1 ; 15/16 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345064" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/2 à 15/5</a> <span class="new-badge">NEW</span></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/2→15/5</td></tr>
   </tbody>
 </table>

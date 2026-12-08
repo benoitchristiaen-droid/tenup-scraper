@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-07T17:31:22+01:00",
-    "tournament_count": 109,
+    "last_scrape": "2026-12-08T17:05:49+01:00",
+    "tournament_count": 118,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
       "distance_km": 20,
@@ -336,6 +336,19 @@
       "distance": "15,8 km",
       "epreuves": "Senior NC→30/1",
       "first_seen": "2026-11-27T15:31:18+01:00"
+    },
+    {
+      "id": "MOJA_347171",
+      "name": "TMC Interne 15/16 ans Clamart",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-24",
+      "location": {
+        "club": "CLAMART (TC)",
+        "city": "CLAMART"
+      },
+      "distance": "6,7 km",
+      "epreuves": "15/16 ans NC→0",
+      "first_seen": "2026-12-08T17:05:49+01:00"
     },
     {
       "id": "MOJA_219402",
@@ -1428,6 +1441,110 @@
       "distance": "8,5 km",
       "epreuves": "13/14 ans NC→N1 ; 15/16 ans NC→N1",
       "first_seen": "2026-12-07T17:31:22+01:00"
+    },
+    {
+      "id": "MOJA_308618",
+      "name": "Grand Prix des jeunes l'Haÿ-les-Roses",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-12",
+      "location": {
+        "club": "C.A.L. TC L'HAY LES ROSES",
+        "city": "L HAY LES ROSES"
+      },
+      "distance": "12,4 km",
+      "epreuves": "13/14 ans NC→N1 ; 15/16 ans NC→N1",
+      "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_320544",
+      "name": "grand tournoi d'hivers",
+      "date_start": "2027-02-06",
+      "date_end": "2027-03-14",
+      "location": {
+        "club": "A.S. MINORANGE",
+        "city": "GUYANCOURT"
+      },
+      "distance": "14,1 km",
+      "epreuves": "Senior NC→N1",
+      "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_321663",
+      "name": "Tournoi Jeune Hiver ASMinorange S1",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-14",
+      "location": {
+        "club": "A.S. MINORANGE",
+        "city": "GUYANCOURT"
+      },
+      "distance": "14,1 km",
+      "epreuves": "15/16 ans NC→N1 ; 13/14 ans NC→N1",
+      "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_328164",
+      "name": "Tournoi Open Seniors",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "RACING CLUB DE FRANCE",
+        "city": "PARIS 17"
+      },
+      "distance": "8,2 km",
+      "epreuves": "Senior NC→N1",
+      "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_330528",
+      "name": "Championnat Individuel 4ème série (décentralisé au TCBB)",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "CD HAUTS DE SEINE",
+        "city": "RUEIL MALMAISON"
+      },
+      "distance": "4,4 km",
+      "epreuves": "Senior NC→30/1",
+      "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_331149",
+      "name": "TOURNOI JEUNES SMTC 13/14 ans et 17/18 ans - GPJ92",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-20",
+      "location": {
+        "club": "MONTROUGE (SMTC)",
+        "city": "MONTROUGE"
+      },
+      "distance": "8,3 km",
+      "epreuves": "13/14 ans NC→N1",
+      "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_336866",
+      "name": "Tournoi Jeunes Meudon Hiver",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-13",
+      "location": {
+        "club": "MEUDON TENNIS (AS)",
+        "city": "MEUDON"
+      },
+      "distance": "5,4 km",
+      "epreuves": "13/14 ans NC→N1 ; 15/16 ans NC→N1",
+      "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_345064",
+      "name": "TMC Morangis SOIREE Messieurs 30/2 à 15/5",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-06",
+      "location": {
+        "club": "T.M. MORANGIS",
+        "city": "MORANGIS"
+      },
+      "distance": "18,6 km",
+      "epreuves": "Senior 30/2→15/5",
+      "first_seen": "2026-12-08T17:05:49+01:00"
     }
   ]
 }
