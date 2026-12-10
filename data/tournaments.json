@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-09T19:35:52+01:00",
-    "tournament_count": 127,
+    "last_scrape": "2026-12-10T21:27:17+01:00",
+    "tournament_count": 135,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
       "distance_km": 20,
@@ -349,6 +349,19 @@
       "distance": "6,7 km",
       "epreuves": "15/16 ans NC→0",
       "first_seen": "2026-12-08T17:05:49+01:00"
+    },
+    {
+      "id": "MOJA_347525",
+      "name": "Jeunes garçons Noel",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-24",
+      "location": {
+        "club": "NEUILLY (AT)",
+        "city": "NEUILLY SUR SEINE"
+      },
+      "distance": "5,7 km",
+      "epreuves": "15/16 ans 30/3→N1",
+      "first_seen": "2026-12-10T21:27:17+01:00"
     },
     {
       "id": "MOJA_219402",
@@ -1183,6 +1196,19 @@
       "first_seen": "2026-11-19T15:01:41+01:00"
     },
     {
+      "id": "MOJA_346887",
+      "name": "TMC Hommes en soirée",
+      "date_start": "2027-01-11",
+      "date_end": "2027-01-14",
+      "location": {
+        "club": "T.C. CROISSY SUR SEINE",
+        "city": "CROISSY SUR SEINE"
+      },
+      "distance": "7,1 km",
+      "epreuves": "Senior 30/3→15/4",
+      "first_seen": "2026-12-10T21:27:17+01:00"
+    },
+    {
       "id": "MOJA_220093",
       "name": "TMC MESSIEURS SAMEDI 16/01/27 - LASA SPORT 2027",
       "date_start": "2027-01-16",
@@ -1651,6 +1677,19 @@
       "first_seen": "2026-12-09T19:35:52+01:00"
     },
     {
+      "id": "MOJA_323175",
+      "name": "UMT AOBUC Février limité 15",
+      "date_start": "2027-02-07",
+      "date_end": "2027-02-12",
+      "location": {
+        "club": "AOBUC TENNIS",
+        "city": "BUC"
+      },
+      "distance": "11,7 km",
+      "epreuves": "Senior 30/2→15",
+      "first_seen": "2026-12-10T21:27:17+01:00"
+    },
+    {
       "id": "MOJA_346548",
       "name": "TMC 13/14 ANS ",
       "date_start": "2027-02-07",
@@ -1662,6 +1701,71 @@
       "distance": "6,1 km",
       "epreuves": "13/14 ans NC→N1",
       "first_seen": "2026-12-09T19:35:52+01:00"
+    },
+    {
+      "id": "MOJA_319218",
+      "name": "TMC JEUNES Garçons NC - 30/1",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-08",
+      "location": {
+        "club": "T.C. VELIZY VILLACOUBLAY",
+        "city": "VELIZY VILLACOUBLAY"
+      },
+      "distance": "8,2 km",
+      "epreuves": "13/14 ans NC→30/1",
+      "first_seen": "2026-12-10T21:27:17+01:00"
+    },
+    {
+      "id": "MOJA_319250",
+      "name": "TMC Jeunes - NC à 30/1",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-08",
+      "location": {
+        "club": "T.C. VELIZY VILLACOUBLAY",
+        "city": "VELIZY VILLACOUBLAY"
+      },
+      "distance": "8,2 km",
+      "epreuves": "15/16 ans NC→N1",
+      "first_seen": "2026-12-10T21:27:17+01:00"
+    },
+    {
+      "id": "MOJA_323170",
+      "name": "UMT AOBUC Février limité 30",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-12",
+      "location": {
+        "club": "AOBUC TENNIS",
+        "city": "BUC"
+      },
+      "distance": "11,7 km",
+      "epreuves": "Senior 30/4→30",
+      "first_seen": "2026-12-10T21:27:17+01:00"
+    },
+    {
+      "id": "MOJA_323182",
+      "name": "UMT AOBUC Février JEUNE",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-12",
+      "location": {
+        "club": "AOBUC TENNIS",
+        "city": "BUC"
+      },
+      "distance": "11,7 km",
+      "epreuves": "13/14 ans NC→N1",
+      "first_seen": "2026-12-10T21:27:17+01:00"
+    },
+    {
+      "id": "MOJA_344720",
+      "name": "Fev2 : 23h en Sénior, à 7h en +40, journée +35",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "TENNIS CLUB PARISIEN DE JOINVILLE",
+        "city": "PARIS 12"
+      },
+      "distance": "17,6 km",
+      "epreuves": "Senior NC→30/1",
+      "first_seen": "2026-12-10T21:27:17+01:00"
     }
   ]
 }
