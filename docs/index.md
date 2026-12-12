@@ -2,9 +2,9 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (137)
+# Tournois de tennis à venir (139)
 
-_Dernière mise à jour : 2026-12-11T22:34:03+01:00_  
+_Dernière mise à jour : 2026-12-12T21:18:12+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
@@ -147,5 +147,7 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr class="is-new"><td>2027-02-08 → 2027-02-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_323182" target="_blank" rel="noopener noreferrer">UMT AOBUC Février JEUNE</a> <span class="new-badge">NEW</span></td><td>AOBUC TENNIS</td><td>BUC</td><td>11,7 km</td><td>13/14 ans NC→N1</td></tr>
     <tr class="is-new"><td>2027-02-08 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_344720" target="_blank" rel="noopener noreferrer">Fev2 : 23h en Sénior, à 7h en +40, journée +35</a> <span class="new-badge">NEW</span></td><td>TENNIS CLUB PARISIEN DE JOINVILLE</td><td>PARIS 12</td><td>17,6 km</td><td>Senior NC→30/1</td></tr>
     <tr class="is-new"><td>2027-02-09</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345094" target="_blank" rel="noopener noreferrer">TMC MORANGIS Garçons 13/14 ans 30/4 à 30/1</a> <span class="new-badge">NEW</span></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>13/14 ans 30/4→30/1</td></tr>
+    <tr class="is-new"><td>2027-02-10 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_299751" target="_blank" rel="noopener noreferrer">Tournoi Jeunes d'Hiver</a> <span class="new-badge">NEW</span></td><td>MARGENCY (TC)</td><td>MARGENCY</td><td>17,6 km</td><td>13/14 ans NC→N1 ; 15/16 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-10 → 2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_321665" target="_blank" rel="noopener noreferrer">Tournoi Jeune ASMinorange Hiver Bis</a> <span class="new-badge">NEW</span></td><td>A.S. MINORANGE</td><td>GUYANCOURT</td><td>14,1 km</td><td>13/14 ans NC→30/1</td></tr>
   </tbody>
 </table>
