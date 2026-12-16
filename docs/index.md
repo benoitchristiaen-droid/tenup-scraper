@@ -4,7 +4,7 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (136)
 
-_Dernière mise à jour : 2026-12-16T01:52:58+01:00_  
+_Dernière mise à jour : 2026-12-16T16:44:30+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
