@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-14T22:50:31+01:00",
-    "tournament_count": 132,
+    "last_scrape": "2026-12-16T01:52:58+01:00",
+    "tournament_count": 136,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
       "distance_km": 20,
@@ -12,19 +12,6 @@
     }
   },
   "tournaments": [
-    {
-      "id": "MOJA_322639",
-      "name": "Dec2 : 23h en Sénior, à 7h en +40, journée +35",
-      "date_start": "2026-12-14",
-      "date_end": "2026-12-20",
-      "location": {
-        "club": "TENNIS CLUB PARISIEN DE JOINVILLE",
-        "city": "PARIS 12"
-      },
-      "distance": "17,6 km",
-      "epreuves": "Senior NC→30/1",
-      "first_seen": "2026-11-06T13:35:30+01:00"
-    },
     {
       "id": "MOJA_290779",
       "name": "2ème CNCT l'Haÿ-les-Roses SD (30 à n°1) et SM (NC à 4/6)",
@@ -1727,6 +1714,71 @@
       "distance": "17,2 km",
       "epreuves": "13/14 ans 30/1→0",
       "first_seen": "2026-12-14T22:50:31+01:00"
+    },
+    {
+      "id": "MOJA_295436",
+      "name": "TCPR : Open jeunes ",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "PLESSIS ROBINSON (TC)",
+        "city": "le Plessis Robinson"
+      },
+      "distance": "8,6 km",
+      "epreuves": "15/16 ans NC→N1",
+      "first_seen": "2026-12-16T01:52:58+01:00"
+    },
+    {
+      "id": "MOJA_317766",
+      "name": "AS Pyramides - Tournoi Open Jeunes",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "A.S. LES PYRAMIDES",
+        "city": "LE PORT MARLY"
+      },
+      "distance": "8,5 km",
+      "epreuves": "13/14 ans NC→N1 ; 15/16 ans NC→N1",
+      "first_seen": "2026-12-16T01:52:58+01:00"
+    },
+    {
+      "id": "MOJA_321664",
+      "name": "Tournoi Jeune ASMinorange Hiver S2",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "A.S. MINORANGE",
+        "city": "GUYANCOURT"
+      },
+      "distance": "14,1 km",
+      "epreuves": "15/16 ans NC→N1 ; 13/14 ans NC→N1",
+      "first_seen": "2026-12-16T01:52:58+01:00"
+    },
+    {
+      "id": "MOJA_323872",
+      "name": "Tournoi Jeunes US Villejuif 2027",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-21",
+      "location": {
+        "club": "US VILLEJUIF",
+        "city": "VILLEJUIF"
+      },
+      "distance": "11,7 km",
+      "epreuves": "13/14 ans NC→N1",
+      "first_seen": "2026-12-16T01:52:58+01:00"
+    },
+    {
+      "id": "MOJA_339755",
+      "name": "TMC Adultes 30/1 à 15/4",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-13",
+      "location": {
+        "club": "T.C. VELIZY VILLACOUBLAY",
+        "city": "VELIZY VILLACOUBLAY"
+      },
+      "distance": "8,2 km",
+      "epreuves": "Senior 30/1→15/4",
+      "first_seen": "2026-12-16T01:52:58+01:00"
     }
   ]
 }
