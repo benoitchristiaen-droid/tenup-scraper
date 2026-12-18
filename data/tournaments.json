@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-17T12:23:11+01:00",
+    "last_scrape": "2026-12-18T11:54:32+01:00",
     "tournament_count": 141,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
@@ -12,32 +12,6 @@
     }
   },
   "tournaments": [
-    {
-      "id": "MOJA_290779",
-      "name": "2ème CNCT l'Haÿ-les-Roses SD (30 à n°1) et SM (NC à 4/6)",
-      "date_start": "2026-12-17",
-      "date_end": "2027-01-03",
-      "location": {
-        "club": "C.A.L. TC L'HAY LES ROSES",
-        "city": "L HAY LES ROSES"
-      },
-      "distance": "12,4 km",
-      "epreuves": "Senior NC→4/6",
-      "first_seen": "2026-10-18T11:15:14+02:00"
-    },
-    {
-      "id": "MOJA_300453",
-      "name": "open CT CHAVILLE",
-      "date_start": "2026-12-17",
-      "date_end": "2027-01-05",
-      "location": {
-        "club": "CHAVILLE (CT)",
-        "city": "CHAVILLE"
-      },
-      "distance": "5,8 km",
-      "epreuves": "Senior NC→N1",
-      "first_seen": "2026-10-18T11:15:14+02:00"
-    },
     {
       "id": "MOJA_212188",
       "name": "TOURNOI TC LES LILAS",
@@ -830,6 +804,19 @@
       "distance": "17,9 km",
       "epreuves": "Senior 30/2→15/4",
       "first_seen": "2026-11-07T12:25:39+01:00"
+    },
+    {
+      "id": "MOJA_350397",
+      "name": "tmc nc- 30/1",
+      "date_start": "2026-12-30",
+      "date_end": "2026-12-30",
+      "location": {
+        "club": "J.S.A. Tennis Club",
+        "city": "MAISONS ALFORT"
+      },
+      "distance": "17,1 km",
+      "epreuves": "Senior NC→30/1",
+      "first_seen": "2026-12-18T11:54:32+01:00"
     },
     {
       "id": "MOJA_337073",
@@ -1844,6 +1831,19 @@
       "distance": "1,0 km",
       "epreuves": "Senior NC→15/1",
       "first_seen": "2026-12-17T12:23:11+01:00"
+    },
+    {
+      "id": "MOJA_331204",
+      "name": "TMC MESSIEURS 4ème Série",
+      "date_start": "2027-02-16",
+      "date_end": "2027-02-17",
+      "location": {
+        "club": "SAINT BRICE (AAE)",
+        "city": "ST BRICE SOUS FORET"
+      },
+      "distance": "19,6 km",
+      "epreuves": "Senior 40→30/1",
+      "first_seen": "2026-12-18T11:54:32+01:00"
     }
   ]
 }
