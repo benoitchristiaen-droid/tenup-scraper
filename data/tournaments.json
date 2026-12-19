@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-18T11:54:32+01:00",
-    "tournament_count": 141,
+    "last_scrape": "2026-12-19T11:26:01+01:00",
+    "tournament_count": 143,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
       "distance_km": 20,
@@ -1196,6 +1196,19 @@
       "first_seen": "2026-11-24T16:25:58+01:00"
     },
     {
+      "id": "MOJA_308011",
+      "name": "TMC HOMMES soiree",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "location": {
+        "club": "LE PETIT SMASH",
+        "city": "PARIS 16"
+      },
+      "distance": "5,4 km",
+      "epreuves": "Senior NC→15/4",
+      "first_seen": "2026-12-19T11:26:01+01:00"
+    },
+    {
       "id": "MOJA_345058",
       "name": "TMC Morangis SOIREE Messieurs 30/3 à 30",
       "date_start": "2027-01-23",
@@ -1285,6 +1298,19 @@
       "distance": "15,9 km",
       "epreuves": "Senior 30/3→0",
       "first_seen": "2026-12-02T00:19:42+01:00"
+    },
+    {
+      "id": "MOJA_327206",
+      "name": "TMC HOMME soiree",
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-30",
+      "location": {
+        "club": "LE PETIT SMASH",
+        "city": "PARIS 16"
+      },
+      "distance": "5,4 km",
+      "epreuves": "Senior NC→15/5",
+      "first_seen": "2026-12-19T11:26:01+01:00"
     },
     {
       "id": "MOJA_322653",
