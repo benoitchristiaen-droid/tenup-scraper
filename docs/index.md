@@ -2,27 +2,14 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (118)
+# Tournois de tennis à venir (106)
 
-_Dernière mise à jour : 2026-12-21T13:28:30+01:00_  
+_Dernière mise à jour : 2026-12-22T13:18:15+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th><th>Épreuves éligibles</th></tr></thead>
   <tbody>
-    <tr><td>2026-12-21 → 2026-12-22</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_211400" target="_blank" rel="noopener noreferrer">TMC 15/16 GARCONS DE VILLENNES</a></td><td>T.C. VILLENNES</td><td>VILLENNES SUR SEINE</td><td>18,7 km</td><td>15/16 ans 30/4→30</td></tr>
-    <tr><td>2026-12-21 → 2027-01-03</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_320933" target="_blank" rel="noopener noreferrer">Tournoi jeune Paris Jean Bouin Noel</a></td><td>PARIS JEAN BOUIN</td><td>PARIS 16</td><td>3,3 km</td><td>13/14 ans NC→N1</td></tr>
-    <tr><td>2026-12-21 → 2027-01-03</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_322644" target="_blank" rel="noopener noreferrer">TCPJ Noël : Horaires des matchs en description</a></td><td>TENNIS CLUB PARISIEN DE JOINVILLE</td><td>PARIS 12</td><td>17,6 km</td><td>13/14 ans NC→30/1 ; Senior NC→30/1</td></tr>
-    <tr><td>2026-12-21 → 2026-12-22</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_323408" target="_blank" rel="noopener noreferrer">Cachan Jeunes Noel</a></td><td>SPORTING TENNIS CACHAN</td><td>CACHAN</td><td>11,1 km</td><td>13/14 ans NC→30/1</td></tr>
-    <tr><td>2026-12-21 → 2026-12-24</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_323669" target="_blank" rel="noopener noreferrer">TMC de Noël</a></td><td>A.A.S. FRESNES</td><td>FRESNES</td><td>13,5 km</td><td>Senior 30/2→15/5</td></tr>
-    <tr><td>2026-12-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_324029" target="_blank" rel="noopener noreferrer">TMC NOËL  30/2...30/1 - de 17:00 à 21:00</a></td><td>LA CHATAIGNERAIE (TC)</td><td>RUEIL MALMAISON</td><td>2,9 km</td><td>Senior 30/2→30/1</td></tr>
-    <tr><td>2026-12-21 → 2026-12-24</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_324709" target="_blank" rel="noopener noreferrer">TMC 13/14 ANS TC GARENNOIS</a></td><td>GARENNOIS (TC)</td><td>NANTERRE</td><td>5,9 km</td><td>13/14 ans 30/3→30/1</td></tr>
-    <tr><td>2026-12-21 → 2026-12-22</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_325320" target="_blank" rel="noopener noreferrer">Tennis Padel Conflans - TMC 15/16ans G - 21-22/26</a></td><td>T.C. CONFLANS STE HONORINE</td><td>CONFLANS STE HONORINE</td><td>19,3 km</td><td>15/16 ans 30/2→15/4</td></tr>
-    <tr><td>2026-12-21 → 2026-12-23</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_325322" target="_blank" rel="noopener noreferrer">Tennis Padel Conflans TMC 30/2 15/4 H 21 au 23/12</a></td><td>T.C. CONFLANS STE HONORINE</td><td>CONFLANS STE HONORINE</td><td>19,3 km</td><td>Senior 30/2→15/4</td></tr>
-    <tr><td>2026-12-21 → 2026-12-23</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328499" target="_blank" rel="noopener noreferrer">TMC séniors 30/4 - 30/1 horaire 8h</a></td><td>ARSENAL CHATILLON (TC)</td><td>CHATILLON</td><td>8,2 km</td><td>Senior 30/4→30/1</td></tr>
-    <tr><td>2026-12-21 → 2026-12-23</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_328504" target="_blank" rel="noopener noreferrer">TMC séniors 30/1 - 15/4 horaire fixe 14h</a></td><td>ARSENAL CHATILLON (TC)</td><td>CHATILLON</td><td>8,2 km</td><td>Senior 30/1→15/4</td></tr>
-    <tr><td>2026-12-21 → 2026-12-23</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_339441" target="_blank" rel="noopener noreferrer">TMC 13/14 et 15/16 Garçons et 13/18 Filles</a></td><td>MENIL (TC DU)</td><td>ASNIERES SUR SEINE</td><td>9,6 km</td><td>13/14 ans NC→N1 ; 15/16 ans NC→N1</td></tr>
-    <tr><td>2026-12-21 → 2026-12-23</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_344599" target="_blank" rel="noopener noreferrer">TMC senior 30 15/3</a></td><td>MENIL (TC DU)</td><td>ASNIERES SUR SEINE</td><td>9,6 km</td><td>Senior 30/1→15/3</td></tr>
     <tr><td>2026-12-22</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_317173" target="_blank" rel="noopener noreferrer">TMC Morangis JOURNEE Messieurs 30/3 à 30/1</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/3→30/1</td></tr>
     <tr><td>2026-12-26 → 2027-01-03</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_302946" target="_blank" rel="noopener noreferrer">TCIM - Tournoi de Noël de NC à 30 senior</a></td><td>ISSY-LES-MOULINEAUX (TC)</td><td>ISSY LES MOULINEAUX</td><td>5,0 km</td><td>Senior NC→30</td></tr>
     <tr><td>2026-12-26</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_317158" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/3 à 30</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/3→30</td></tr>
@@ -128,5 +115,6 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2027-02-15 → 2027-02-19</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_334911" target="_blank" rel="noopener noreferrer">TMC senior ESN en journée NC-30/1</a></td><td>NANTERRE (ES)</td><td>Nanterre</td><td>3,2 km</td><td>Senior NC→30/1</td></tr>
     <tr><td>2027-02-15 → 2027-06-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346822" target="_blank" rel="noopener noreferrer">TOURNOI (RESERVE) DASSAULT SPORTS TENNIS CLUB</a></td><td>DASSAULT SPORTS TENNIS CLUB</td><td>ST CLOUD</td><td>1,0 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-02-16 → 2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_331204" target="_blank" rel="noopener noreferrer">TMC MESSIEURS 4ème Série</a></td><td>SAINT BRICE (AAE)</td><td>ST BRICE SOUS FORET</td><td>19,6 km</td><td>Senior 40→30/1</td></tr>
+    <tr class="is-new"><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345072" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/4 à 30/1</a> <span class="new-badge">NEW</span></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/4→30/1</td></tr>
   </tbody>
 </table>
