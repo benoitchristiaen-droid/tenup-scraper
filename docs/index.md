@@ -4,7 +4,7 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (111)
 
-_Dernière mise à jour : 2026-12-25T12:53:47+01:00_  
+_Dernière mise à jour : 2026-12-26T12:22:36+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
@@ -54,7 +54,7 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2027-01-09</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220091" target="_blank" rel="noopener noreferrer">TMC MESSIEURS SAMEDI 09/01/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-01-10</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220092" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 10/01/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-01-11 → 2027-02-04</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_323107" target="_blank" rel="noopener noreferrer">Pré-qualif OPEN Stade Français / AOBUC</a></td><td>AOBUC TENNIS</td><td>BUC</td><td>11,7 km</td><td>13/14 ans NC→N1</td></tr>
-    <tr class="is-new"><td>2027-01-11 → 2027-01-14</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346887" target="_blank" rel="noopener noreferrer">TMC Hommes en soirée</a> <span class="new-badge">NEW</span></td><td>T.C. CROISSY SUR SEINE</td><td>CROISSY SUR SEINE</td><td>7,1 km</td><td>Senior 30/3→15/4</td></tr>
+    <tr><td>2027-01-11 → 2027-01-14</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346887" target="_blank" rel="noopener noreferrer">TMC Hommes en soirée</a></td><td>T.C. CROISSY SUR SEINE</td><td>CROISSY SUR SEINE</td><td>7,1 km</td><td>Senior 30/3→15/4</td></tr>
     <tr><td>2027-01-16</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220093" target="_blank" rel="noopener noreferrer">TMC MESSIEURS SAMEDI 16/01/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-01-16</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345055" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/1 à 15/4</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/1→15/4</td></tr>
     <tr><td>2027-01-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220094" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 17/01/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
@@ -118,8 +118,8 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2027-02-15 → 2027-06-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346822" target="_blank" rel="noopener noreferrer">TOURNOI (RESERVE) DASSAULT SPORTS TENNIS CLUB</a></td><td>DASSAULT SPORTS TENNIS CLUB</td><td>ST CLOUD</td><td>1,0 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-02-16 → 2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_331204" target="_blank" rel="noopener noreferrer">TMC MESSIEURS 4ème Série</a></td><td>SAINT BRICE (AAE)</td><td>ST BRICE SOUS FORET</td><td>19,6 km</td><td>Senior 40→30/1</td></tr>
     <tr><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345072" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/4 à 30/1</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/4→30/1</td></tr>
-    <tr class="is-new"><td>2027-02-21 → 2027-04-04</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220036" target="_blank" rel="noopener noreferrer">TOURNOI - MASTERS LASA SPORT 2027 E6</a> <span class="new-badge">NEW</span></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→4/6</td></tr>
-    <tr class="is-new"><td>2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220099" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 21/02/27 - LASA SPORT 2027</a> <span class="new-badge">NEW</span></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
+    <tr><td>2027-02-21 → 2027-04-04</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220036" target="_blank" rel="noopener noreferrer">TOURNOI - MASTERS LASA SPORT 2027 E6</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→4/6</td></tr>
+    <tr><td>2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220099" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 21/02/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr class="is-new"><td>2027-02-22 → 2027-04-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_350692" target="_blank" rel="noopener noreferrer">Tournoi Seniors Journée TC Antony</a> <span class="new-badge">NEW</span></td><td>ANTONY (TC)</td><td>ANTONY</td><td>12,8 km</td><td>Senior 30/4→15/1</td></tr>
   </tbody>
 </table>
