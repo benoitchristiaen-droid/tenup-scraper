@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_scrape": "2026-12-27T12:32:07+01:00",
-    "tournament_count": 99,
+    "last_scrape": "2026-12-28T14:48:36+01:00",
+    "tournament_count": 95,
     "scrape_params": {
       "city": "Saint-Cloud, 92210",
       "distance_km": 20,
@@ -12,58 +12,6 @@
     }
   },
   "tournaments": [
-    {
-      "id": "MOJA_318012",
-      "name": "TMC SENIORS MESSIEURS NC À 30/1",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-30",
-      "location": {
-        "club": "A.S. MINORANGE",
-        "city": "GUYANCOURT"
-      },
-      "distance": "14,1 km",
-      "epreuves": "Senior NC→30/1",
-      "first_seen": "2026-11-13T13:43:59+01:00"
-    },
-    {
-      "id": "MOJA_318424",
-      "name": "TMC 13/14 Garçons NC à 30/1",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-30",
-      "location": {
-        "club": "A.S. MINORANGE",
-        "city": "GUYANCOURT"
-      },
-      "distance": "14,1 km",
-      "epreuves": "13/14 ans NC→30/1",
-      "first_seen": "2026-10-30T12:07:23+01:00"
-    },
-    {
-      "id": "MOJA_324579",
-      "name": "TMC LAST26 - Messieurs - 30/3 à 30",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-30",
-      "location": {
-        "club": "T.C. VILLEPREUX",
-        "city": "VILLEPREUX"
-      },
-      "distance": "15,5 km",
-      "epreuves": "Senior 30/3→30",
-      "first_seen": "2026-11-12T14:25:19+01:00"
-    },
-    {
-      "id": "MOJA_345223",
-      "name": "TMC JEUNES 13/14 ANS  de THIAIS  30/5 ; 30/1",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-28",
-      "location": {
-        "club": "TC THIAIS",
-        "city": "Thiais"
-      },
-      "distance": "17,5 km",
-      "epreuves": "13/14 ans 30/5→30/1",
-      "first_seen": "2026-12-05T14:57:03+01:00"
-    },
     {
       "id": "MOJA_324058",
       "name": "TMC NOËL  30/3...30/1 - de 17:00 à 21:00",

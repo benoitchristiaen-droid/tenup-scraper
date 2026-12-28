@@ -2,18 +2,14 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (99)
+# Tournois de tennis à venir (95)
 
-_Dernière mise à jour : 2026-12-27T12:32:07+01:00_  
+_Dernière mise à jour : 2026-12-28T14:48:36+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th><th>Épreuves éligibles</th></tr></thead>
   <tbody>
-    <tr><td>2026-12-27 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_318012" target="_blank" rel="noopener noreferrer">TMC SENIORS MESSIEURS NC À 30/1</a></td><td>A.S. MINORANGE</td><td>GUYANCOURT</td><td>14,1 km</td><td>Senior NC→30/1</td></tr>
-    <tr><td>2026-12-27 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_318424" target="_blank" rel="noopener noreferrer">TMC 13/14 Garçons NC à 30/1</a></td><td>A.S. MINORANGE</td><td>GUYANCOURT</td><td>14,1 km</td><td>13/14 ans NC→30/1</td></tr>
-    <tr><td>2026-12-27 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_324579" target="_blank" rel="noopener noreferrer">TMC LAST26 - Messieurs - 30/3 à 30</a></td><td>T.C. VILLEPREUX</td><td>VILLEPREUX</td><td>15,5 km</td><td>Senior 30/3→30</td></tr>
-    <tr><td>2026-12-27 → 2026-12-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345223" target="_blank" rel="noopener noreferrer">TMC JEUNES 13/14 ANS  de THIAIS  30/5 ; 30/1</a></td><td>TC THIAIS</td><td>Thiais</td><td>17,5 km</td><td>13/14 ans 30/5→30/1</td></tr>
     <tr><td>2026-12-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_324058" target="_blank" rel="noopener noreferrer">TMC NOËL  30/3...30/1 - de 17:00 à 21:00</a></td><td>LA CHATAIGNERAIE (TC)</td><td>RUEIL MALMAISON</td><td>2,9 km</td><td>Senior 30/3→30/1</td></tr>
     <tr><td>2026-12-28 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_326464" target="_blank" rel="noopener noreferrer">TMC 4ème série de Noël du CAM</a></td><td>MONTROUGE (CA)</td><td>MONTROUGE</td><td>9,2 km</td><td>Senior 30/5→30/1</td></tr>
     <tr><td>2026-12-28 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_330227" target="_blank" rel="noopener noreferrer">TMC_SM_30/2 à 30  (3matchs) dec2026</a></td><td>T.C.M. BOIS D'ARCY</td><td>BOIS D ARCY</td><td>14,4 km</td><td>Senior 30/2→30</td></tr>
