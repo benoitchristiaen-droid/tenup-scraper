@@ -4,16 +4,12 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (95)
 
-_Dernière mise à jour : 2026-12-28T14:48:36+01:00_  
+_Dernière mise à jour : 2026-12-29T14:14:06+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th><th>Épreuves éligibles</th></tr></thead>
   <tbody>
-    <tr><td>2026-12-28</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_324058" target="_blank" rel="noopener noreferrer">TMC NOËL  30/3...30/1 - de 17:00 à 21:00</a></td><td>LA CHATAIGNERAIE (TC)</td><td>RUEIL MALMAISON</td><td>2,9 km</td><td>Senior 30/3→30/1</td></tr>
-    <tr><td>2026-12-28 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_326464" target="_blank" rel="noopener noreferrer">TMC 4ème série de Noël du CAM</a></td><td>MONTROUGE (CA)</td><td>MONTROUGE</td><td>9,2 km</td><td>Senior 30/5→30/1</td></tr>
-    <tr><td>2026-12-28 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_330227" target="_blank" rel="noopener noreferrer">TMC_SM_30/2 à 30  (3matchs) dec2026</a></td><td>T.C.M. BOIS D'ARCY</td><td>BOIS D ARCY</td><td>14,4 km</td><td>Senior 30/2→30</td></tr>
-    <tr><td>2026-12-28 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346524" target="_blank" rel="noopener noreferrer">TMC seniors Hommes</a></td><td>TENNIS CLUB BERANGER</td><td>CHATILLON</td><td>7,1 km</td><td>Senior 30/4→30</td></tr>
     <tr><td>2026-12-29</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_319859" target="_blank" rel="noopener noreferrer">TMC 13/16ANS CHAMBOURCY 30/2-30/1</a></td><td>A.S.M. CHAMBOURCY</td><td>CHAMBOURCY</td><td>14,7 km</td><td>15/16 ans 30/2→30/1</td></tr>
     <tr><td>2026-12-29 → 2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_323498" target="_blank" rel="noopener noreferrer">TMC  30/2 a 15/4  ES Stains</a></td><td>ESPERANCE SPORTIVE STAINS</td><td>STAINS</td><td>17,9 km</td><td>Senior 30/2→15/4</td></tr>
     <tr><td>2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_350397" target="_blank" rel="noopener noreferrer">tmc nc- 30/1</a></td><td>J.S.A. Tennis Club</td><td>MAISONS ALFORT</td><td>17,1 km</td><td>Senior NC→30/1</td></tr>
@@ -69,6 +65,8 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2027-02-06 → 2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_331149" target="_blank" rel="noopener noreferrer">TOURNOI JEUNES SMTC 13/14 ans et 17/18 ans - GPJ92</a></td><td>MONTROUGE (SMTC)</td><td>MONTROUGE</td><td>8,3 km</td><td>13/14 ans NC→N1</td></tr>
     <tr><td>2027-02-06 → 2027-02-13</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_336866" target="_blank" rel="noopener noreferrer">Tournoi Jeunes Meudon Hiver</a></td><td>MEUDON TENNIS (AS)</td><td>MEUDON</td><td>5,4 km</td><td>13/14 ans NC→N1 ; 15/16 ans NC→N1</td></tr>
     <tr><td>2027-02-06</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345064" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/2 à 15/5</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/2→15/5</td></tr>
+    <tr class="is-new"><td>2027-02-06 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_348220" target="_blank" rel="noopener noreferrer">Tournoi open senior de février du CAM</a> <span class="new-badge">NEW</span></td><td>MONTROUGE (CA)</td><td>MONTROUGE</td><td>9,2 km</td><td>Senior NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-06</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_350332" target="_blank" rel="noopener noreferrer">TMC HOMMES soiree</a> <span class="new-badge">NEW</span></td><td>LE PETIT SMASH</td><td>PARIS 16</td><td>5,4 km</td><td>Senior NC→15/5</td></tr>
     <tr><td>2027-02-07 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_299421" target="_blank" rel="noopener noreferrer">TCPJ Open Jeunes et Adultes 07/02 au 21/02</a></td><td>TENNIS CLUB PARISIEN DE JOINVILLE</td><td>PARIS 12</td><td>17,6 km</td><td>15/16 ans NC→15/2 ; 13/14 ans NC→15/3 ; Senior NC→3/6</td></tr>
     <tr><td>2027-02-07 → 2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_301191" target="_blank" rel="noopener noreferrer">Tournoi homme 3/6 semaine 16h et tout le weekend</a></td><td>MONTMAGNY CH GRIMAUD TC</td><td>MONTMAGNY</td><td>16,5 km</td><td>Senior NC→3/6</td></tr>
     <tr><td>2027-02-07 → 2027-02-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_309887" target="_blank" rel="noopener noreferrer">Tournoi 11/18 ans GPJeunes 92</a></td><td>CLAMART (TC)</td><td>CLAMART</td><td>6,7 km</td><td>13/14 ans NC→N1 ; 15/16 ans NC→N1</td></tr>
@@ -101,9 +99,11 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2027-02-15 → 2027-02-19</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_334911" target="_blank" rel="noopener noreferrer">TMC senior ESN en journée NC-30/1</a></td><td>NANTERRE (ES)</td><td>Nanterre</td><td>3,2 km</td><td>Senior NC→30/1</td></tr>
     <tr><td>2027-02-15 → 2027-06-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346822" target="_blank" rel="noopener noreferrer">TOURNOI (RESERVE) DASSAULT SPORTS TENNIS CLUB</a></td><td>DASSAULT SPORTS TENNIS CLUB</td><td>ST CLOUD</td><td>1,0 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-02-16 → 2027-02-17</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_331204" target="_blank" rel="noopener noreferrer">TMC MESSIEURS 4ème Série</a></td><td>SAINT BRICE (AAE)</td><td>ST BRICE SOUS FORET</td><td>19,6 km</td><td>Senior 40→30/1</td></tr>
+    <tr class="is-new"><td>2027-02-17 → 2027-02-18</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_352341" target="_blank" rel="noopener noreferrer">TMC 11/14 ans Paris Jean Bouin</a> <span class="new-badge">NEW</span></td><td>PARIS JEAN BOUIN</td><td>PARIS 16</td><td>3,3 km</td><td>13/14 ans 30/2→15/4</td></tr>
     <tr><td>2027-02-20</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_345072" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/4 à 30/1</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/4→30/1</td></tr>
     <tr><td>2027-02-21 → 2027-04-04</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220036" target="_blank" rel="noopener noreferrer">TOURNOI - MASTERS LASA SPORT 2027 E6</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→4/6</td></tr>
     <tr><td>2027-02-21</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220099" target="_blank" rel="noopener noreferrer">TMC MESSIEURS DIMANCHE 21/02/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-02-22 → 2027-04-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_350692" target="_blank" rel="noopener noreferrer">Tournoi Seniors Journée TC Antony</a></td><td>ANTONY (TC)</td><td>ANTONY</td><td>12,8 km</td><td>Senior 30/4→15/1</td></tr>
+    <tr class="is-new"><td>2027-02-27</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220101" target="_blank" rel="noopener noreferrer">TMC MESSIEURS SAMEDI 27/02/27 - LASA SPORT 2027</a> <span class="new-badge">NEW</span></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
   </tbody>
 </table>
