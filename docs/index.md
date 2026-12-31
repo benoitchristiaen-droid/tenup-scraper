@@ -4,13 +4,12 @@ title: Tournois TenUp
 
 # Tournois de tennis à venir (96)
 
-_Dernière mise à jour : 2026-12-30T13:26:47+01:00_  
+_Dernière mise à jour : 2026-12-31T13:49:59+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th><th>Épreuves éligibles</th></tr></thead>
   <tbody>
-    <tr><td>2026-12-30</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_350397" target="_blank" rel="noopener noreferrer">tmc nc- 30/1</a></td><td>J.S.A. Tennis Club</td><td>MAISONS ALFORT</td><td>17,1 km</td><td>Senior NC→30/1</td></tr>
     <tr><td>2026-12-31</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_337073" target="_blank" rel="noopener noreferrer">TMC 13/14 ANS</a></td><td>T.C. GIF SUR YVETTE</td><td>GIF SUR YVETTE</td><td>18,3 km</td><td>13/14 ans 30/3→15/5</td></tr>
     <tr><td>2027-01-01 → 2027-01-03</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_334424" target="_blank" rel="noopener noreferrer">TMC hommes du nouvel an ASVLB</a></td><td>A.S. VILLIERS LE BACLE</td><td>VILLIERS LE BACLE</td><td>15,1 km</td><td>Senior NC→30/1</td></tr>
     <tr><td>2027-01-01 → 2027-03-31</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_348753" target="_blank" rel="noopener noreferrer">MARCO TROPHY 2026</a></td><td>POLO DE PARIS</td><td>PARIS 16</td><td>2,6 km</td><td>Senior NC→N1</td></tr>
@@ -75,6 +74,7 @@ _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, 
     <tr><td>2027-02-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_320823" target="_blank" rel="noopener noreferrer">TMC Messieurs 4ème série - journée - 8 joueurs</a></td><td>T.C. JOSASSIEN</td><td>JOUY EN JOSAS</td><td>9,9 km</td><td>Senior NC→30/1</td></tr>
     <tr><td>2027-02-07 → 2027-02-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_323175" target="_blank" rel="noopener noreferrer">UMT AOBUC Février limité 15</a></td><td>AOBUC TENNIS</td><td>BUC</td><td>11,7 km</td><td>Senior 30/2→15</td></tr>
     <tr><td>2027-02-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_346548" target="_blank" rel="noopener noreferrer">TMC 13/14 ANS</a></td><td>LE PETIT SMASH</td><td>PUTEAUX</td><td>6,1 km</td><td>13/14 ans NC→N1</td></tr>
+    <tr class="is-new"><td>2027-02-07</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_353773" target="_blank" rel="noopener noreferrer">TMC d'hiver sénior 16:00 / 20:00  30/5...30/1</a> <span class="new-badge">NEW</span></td><td>LA CHATAIGNERAIE (TC)</td><td>RUEIL MALMAISON</td><td>2,9 km</td><td>Senior 30/5→30/1</td></tr>
     <tr><td>2027-02-08</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_319218" target="_blank" rel="noopener noreferrer">TMC JEUNES Garçons NC - 30/1</a></td><td>T.C. VELIZY VILLACOUBLAY</td><td>VELIZY VILLACOUBLAY</td><td>8,2 km</td><td>13/14 ans NC→30/1</td></tr>
     <tr><td>2027-02-08</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_319250" target="_blank" rel="noopener noreferrer">TMC Jeunes - NC à 30/1</a></td><td>T.C. VELIZY VILLACOUBLAY</td><td>VELIZY VILLACOUBLAY</td><td>8,2 km</td><td>15/16 ans NC→N1</td></tr>
     <tr><td>2027-02-08 → 2027-02-12</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_323170" target="_blank" rel="noopener noreferrer">UMT AOBUC Février limité 30</a></td><td>AOBUC TENNIS</td><td>BUC</td><td>11,7 km</td><td>Senior 30/4→30</td></tr>
