@@ -2,16 +2,14 @@
 title: Tournois TenUp
 ---
 
-# Tournois de tennis à venir (95)
+# Tournois de tennis à venir (93)
 
-_Dernière mise à jour : 2027-01-01T14:19:00+01:00_  
+_Dernière mise à jour : 2027-01-02T12:52:26+01:00_  
 _Recherche : ville **Saint-Cloud, 92210**, rayon **20 km**, éligible **30/1**, épreuves **SM**, 13/14 ans, 15/16 ans et Seniors, hors tournois en journée (sauf week-end et vacances zone C)._
 
 <table class="tournaments">
   <thead><tr><th>Date</th><th>Tournoi</th><th>Club</th><th>Ville</th><th>Distance</th><th>Épreuves éligibles</th></tr></thead>
   <tbody>
-    <tr><td>2027-01-01 → 2027-01-03</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_334424" target="_blank" rel="noopener noreferrer">TMC hommes du nouvel an ASVLB</a></td><td>A.S. VILLIERS LE BACLE</td><td>VILLIERS LE BACLE</td><td>15,1 km</td><td>Senior NC→30/1</td></tr>
-    <tr><td>2027-01-01 → 2027-03-31</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_348753" target="_blank" rel="noopener noreferrer">MARCO TROPHY 2026</a></td><td>POLO DE PARIS</td><td>PARIS 16</td><td>2,6 km</td><td>Senior NC→N1</td></tr>
     <tr><td>2027-01-02 → 2027-02-05</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220033" target="_blank" rel="noopener noreferrer">TOURNOI - MASTERS LASA SPORT 2027 E5</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→4/6</td></tr>
     <tr><td>2027-01-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_220089" target="_blank" rel="noopener noreferrer">TMC MESSIEURS SAMEDI 02/01/27 - LASA SPORT 2027</a></td><td>LASA SPORT ORGANISATION</td><td>MONTREUIL</td><td>18,6 km</td><td>Senior NC→15/1</td></tr>
     <tr><td>2027-01-02</td><td><a href="https://tenup.fft.fr/tournoi/MOJA_317163" target="_blank" rel="noopener noreferrer">TMC Morangis SOIREE Messieurs 30/3 à 30</a></td><td>T.M. MORANGIS</td><td>MORANGIS</td><td>18,6 km</td><td>Senior 30/3→30</td></tr>
